@@ -1,5 +1,7 @@
 # AppRankTrends MCP server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/alilouteck-a11y/appranktrends-mcp)
+
 App Store and Google Play data for AI assistants (Claude, ChatGPT, Cursor, Windsurf and any MCP client):
 live top charts, app details, reviews, keyword research, growth, new releases and removed apps.
 
